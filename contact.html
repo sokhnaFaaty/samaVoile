@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sama Voile - Contact</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+        @theme {
+        --color-clifford: #da373d;
+      }
+    </style>
+    <link href="https://googleapis.com" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#C5A880',
+                            darkGold: '#8C6212',
+                            cream: '#FFF9EE',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .custom-shape {
+            border-top-left-radius: 100px;
+            border-bottom-right-radius: 100px;
+        }
+    </style>
+</head>
+<body class="bg-[#FDFBF7] text-[#2C2520] text-gray-800 antialiased font-sans">
+
+    <!-- En-tête / Navigation -->
+    <header class="bg-[#8B5A00] text-white sticky top-5 z-50 shadow-md rounded-4xl">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center relative">
+            <div class="flex items-center space-x-2">
+                <img src="asset/Sama.png" alt="Sama Logo"
+                    class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-brand-darkGold font-bold text-xl">
+            </div>
+            
+            <!-- Menu Bureau (Caché sur mobile) -->
+            <nav class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="index.html" class="hover:text-brand-gold transition">Accueil</a>
+                <a href="apropos.html" class="hover:text-brand-gold transition">A propos</a>
+                <a href="service.html" class="hover:text-brand-gold transition">Services</a>
+                <a href="contact.html" class="hover:text-brand-gold transition">Contact</a>
+            </nav>
+            
+            <!-- Bouton Suivez-nous (Caché sur mobile) -->
+            <a href="#"
+                class="hidden md:inline-block bg-white text-black px-5 py-2 rounded-md text-sm font-medium hover:bg-brand-cream transition">Suivez-nous</a>
+
+            <!-- Bouton Burger (Visible UNIQUEMENT sur mobile) -->
+            <button id="menu-btn" class="block md:hidden text-white focus:outline-none p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://w3.org">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+
+            <!-- Menu Déroulant Mobile (Caché par défaut) -->
+            <div id="mobile-menu" class="hidden absolute top-full left-0 right-0 mt-2 bg-[#8B5A00] rounded-2xl shadow-xl p-6 flex flex-col space-y-4 text-center border border-white/10 z-50">
+                <a href="index.html" class="hover:text-amber-200 transition py-2 border-b border-white/10">Accueil</a>
+                <a href="apropos.html" class="hover:text-amber-200 transition py-2 border-b border-white/10">A propos</a>
+                <a href="service.html" class="hover:text-amber-200 transition py-2 border-b border-white/10">Services</a>
+                <a href="contact.html" class="hover:text-amber-200 transition py-2">Contact</a>
+                <a href="#" class="bg-white text-black px-5 py-2 rounded-md text-sm font-medium hover:bg-brand-cream transition mt-2">Suivez-nous</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. HERO SECTION -->
+    <section class="relative w-full h-[350px] md:h-[450px] overflow-hidden">
+        <img src="asset/c7d0d1b04d374e62e497a52264e7364e.jpg" alt="Collection de voiles Sama" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black/20 flex flex-col justify-center px-6 md:px-24 text-white">
+            <span class="text-xs font-semibold tracking-widest uppercase mb-1 opacity-90">Accueil / Contact</span>
+            <h1 class="serif-title text-4xl md:text-6xl font-light tracking-wide uppercase">
+                Contact
+            </h1>
+        </div>
+    </section>
+
+    <!-- 3. SECTION CONTACT -->
+    <main class="max-w-6xl mx-auto px-6 py-16 md:py-20">
+        <div class="flex flex-col lg:flex-row gap-16 lg:gap-24">
+            
+            <!-- Colonne Gauche : Infos -->
+            <div class="w-full lg:w-1/3 space-y-6">
+                <h2 class="text-[#876211] text-2xl font-bold tracking-wide">Contactez-nous</h2>
+                <p class="text-xs text-gray-500 font-medium">Notre sympathique équipe est à votre écoute.</p>
+                
+                <div class="space-y-4 pt-4 text-xs font-medium text-gray-700">
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-400">✉</span>
+                        <span>samavoile@gmail.com</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-400">📞</span>
+                        <span>+221 76 691 12 25</span>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <span class="text-gray-400">📍</span>
+                        <span>Zac Mbao</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Colonne Droite : Formulaire -->
+            <div class="w-full lg:w-2/3">
+                <form class="space-y-5 text-xs text-gray-700">
+                    <!-- Nom et Prénom -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="font-medium">Nom</label>
+                            <input type="text" class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent focus:outline-none focus:border-gray-500">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="font-medium">Prénom</label>
+                            <input type="text" class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent focus:outline-none focus:border-gray-500">
+                        </div>
+                    </div>
+
+                    <!-- Email et Téléphone -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div class="space-y-1">
+                            <label class="font-medium">Email</label>
+                            <input type="email" class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent focus:outline-none focus:border-gray-500">
+                        </div>
+                        <div class="space-y-1">
+                            <label class="font-medium">Téléphone</label>
+                            <input type="tel" class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent focus:outline-none focus:border-gray-500">
+                        </div>
+                    </div>
+
+                    <!-- Selecteur -->
+                    <div class="space-y-1">
+                        <label class="font-medium">choisissez votre type de voile</label>
+                        <select class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent text-gray-400 focus:outline-none focus:border-gray-500">
+                            <option>sélectionner ...</option>
+                        </select>
+                    </div>
+
+                    <!-- Boutons Radio -->
+                    <div class="space-y-2">
+                        <label class="font-medium">Quel est votre meilleur choix ?</label>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-4 gap-y-2">
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Jersey
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Turbant
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Mousseline (Chiffon)
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Khimar
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Crêpe / Georgette
+                            </label>
+                            <label class="flex items-center gap-2 cursor-pointer">
+                                <input type="radio" name="choix" class="accent-[#876211]"> Coton / Viscose
+                            </label>
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="space-y-1">
+                        <label class="font-medium">Message</label>
+                        <textarea rows="4" placeholder="écrivez votre message" class="w-full border border-gray-300 rounded px-3 py-2 bg-transparent focus:outline-none focus:border-gray-500 placeholder-gray-400"></textarea>
+                    </div>
+
+                    <!-- Checkbox -->
+                    <label class="flex items-center gap-2 cursor-pointer pt-1">
+                        <input type="checkbox" class="accent-[#876211]">
+                        <span class="text-[10px] font-medium opacity-80">J'accepte les conditions d'utilisations</span>
+                    </label>
+
+                    <!-- Bouton Submit -->
+                    <div class="pt-2">
+                        <button type="submit" class="w-full md:w-auto bg-[#876211] text-white px-10 py-2 rounded font-medium shadow-sm hover:opacity-90 transition-opacity">
+                            envoyer
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <!-- 4. SECTION FAQ -->
+        <div class="mt-24 md:mt-32 space-y-10">
+            <div class="text-center max-w-2xl mx-auto space-y-4">
+                <h2 class="text-[#876211] text-2xl font-bold tracking-wide uppercase">Les questions fréquentes</h2>
+                <p class="text-[11px] md:text-xs leading-relaxed text-gray-500">
+                    "Est-ce que le tissu est opaque ?" ou "Est-ce qu'il tient chaud en été ?". Les clientes recherchent des tissus fluides et respirants (comme la soie de Médine ou le jersey) tout en s'assurant qu'ils respectent les critères de non-transparence.
+                </p>
+            </div>
+
+            <!-- Grille FAQ (2 Colonnes) -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 pt-4 text-xs font-semibold text-gray-800">
+                
+                <!-- Bloc Gauche -->
+                <div class="space-y-3">
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Est-il transparent ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Est-ce qu'il glisse ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Tient-il chaud en été ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Faut-il le repasser ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Bouloche-t-il au lavage ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                </div>
+
+                <!-- Bloc Droite -->
+                <div class="space-y-3">
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Est-il assez long ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>C'est un modèle à enfiler ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Convient-il pour le sport ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Faut-il des épingles ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                    <div class="border border-gray-300 rounded px-4 py-3 flex justify-between items-center bg-transparent">
+                        <span>Quel bonnet mettre en dessous ?</span><span class="text-gray-400 font-light">+</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- 5. FOOTER -->
+    <footer class="bg-[#876211] text-white pt-12 pb-10 px-6 md:px-12">
+        <div class="max-w-7xl mx-auto">
+            <!-- Logo -->
+            <div class="mb-14">
+                <div class="bg-white rounded-full w-24 h-24 flex items-center justify-center shadow-sm">
+                    <img src="asset/Sama.png" alt="Sama Voile" class="w-16 h-16 object-contain">
+                </div>
+            </div>
+
+            <!-- Contenu -->
+            <div class="flex flex-col md:flex-row justify-between items-end gap-8 pb-4">
+                <nav class="flex flex-wrap gap-6 text-sm font-normal tracking-wide pb-1">
+                    <a href="#" class="hover:opacity-80 transition-opacity">Accueil</a>
+                    <a href="#" class="hover:opacity-80 transition-opacity">A propos</a>
+                    <a href="#" class="hover:opacity-80 transition-opacity">Services</a>
+                    <a href="#" class="hover:opacity-80 transition-opacity">Contact</a>
+                </nav>
+
+                <div class="w-full md:w-auto text-left">
+                    <h3 class="text-xs font-medium tracking-wide mb-2 opacity-90">S'inscrire au Newsletter de Sama Voile</h3>
+                    <div class="flex gap-2">
+                        <input type="email" placeholder="Enter your email" class="bg-transparent border border-white/30 rounded px-3 py-1.5 text-xs w-full md:w-64 placeholder-white/40 focus:outline-none focus:border-white transition-colors">
+                        <button class="border border-white/40 rounded px-5 py-1.5 text-xs font-medium hover:bg-white hover:text-[#876211] transition-all whitespace-nowrap">S'inscrire</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/20 mt-1"></div>
+        </div>
+    </footer>
+
+
+    <!-- Script JavaScript à placer juste avant la fermeture de ta balise </body> -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Fermer le menu si on clique en dehors
+        document.addEventListener('click', (e) => {
+            if (!menuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+
+</body>
+</html>
